@@ -100,10 +100,7 @@ useHead({
         <p class="title">
           Feuerwehr-Treppenlauf im <em>zweit</em>höchsten Kirchturm der Welt!
         </p>
-        <p class="subtitle">
-          <del class="mr-1">Freitag, 12. Juni 2026</del>Freitag, 22. Mai 2026 im
-          Ulmer Münster
-        </p>
+        <p class="subtitle">Freitag, 22. Mai 2026 im Ulmer Münster</p>
 
         <p class="my-6">
           Hast du Bock drauf? Dann trag deine Kontaktdaten ein und wir melden
