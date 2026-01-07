@@ -103,11 +103,13 @@ useHead({
         <p class="subtitle">Freitag, 22. Mai 2026 im Ulmer Münster</p>
 
         <p class="my-6">
-          Hast du Bock drauf? Dann trag deine Kontaktdaten ein und wir melden
-          uns sobald es etwas genaueres zum Wettkampf gibt ツ
+          <a
+            href="https://ulmer-muensterturmlauf.de/#disziplinen"
+            class="button is-primary is-fullwidth"
+          >
+            Zur Anmeldung geht's hier lang
+          </a>
         </p>
-
-        <InterestForm />
       </div>
 
       <footer class="footer px-6">
