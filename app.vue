@@ -69,7 +69,7 @@ useHead({
         style="
           background-image: url(/images/hero.jpg);
           background-size: cover;
-          background-position: 0% 50%;
+          background-position: 0% 20%;
           min-height: 50vh;
         "
       >
@@ -85,7 +85,6 @@ useHead({
           height: 100%;
           background-image: url(/images/hero.jpg);
           background-size: cover;
-          background-position: 75% 0%;
         "
       >
         &nbsp;
