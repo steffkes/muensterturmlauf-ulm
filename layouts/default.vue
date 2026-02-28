@@ -8,6 +8,11 @@ useSeoMeta({
   description: event.description + " (Freitag, 22. Mai 2026)",
 });
 
+const activeNavbar = ref(false);
+const toggleNavbar = () => (activeNavbar.value = !activeNavbar.value);
+
+const route = useRoute();
+
 useHead({
   titleTemplate: (pageTitle) =>
     [pageTitle, event.name].filter(Boolean).join(" | "),
@@ -118,7 +123,51 @@ useHead({
           Feuerwehr-Treppenlauf im <em>zweit</em>höchsten Kirchturm der Welt!
         </p>
         <p class="subtitle">Freitag, 22. Mai 2026 im Ulmer Münster</p>
+      </div>
 
+      <nav
+        class="navbar px-6 is-transparent is-light"
+        style="background-color: transparent"
+      >
+        <div class="navbar-brand">
+          <a
+            class="navbar-burger"
+            :class="{ 'is-active': activeNavbar }"
+            @click="toggleNavbar"
+          >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <div class="navbar-menu" :class="{ 'is-active': activeNavbar }">
+          <div class="navbar-start">
+            <a
+              href="/"
+              class="navbar-item"
+              :class="{ 'is-selected': route.path == '/' }"
+              >Startseite</a
+            >
+          </div>
+
+          <div class="navbar-end">
+            <div class="navbar-item">
+              <div class="buttons">
+                <a
+                  href="//ulmer-muensterturmlauf.de/#disziplinen"
+                  class="button is-success"
+                >
+                  Anmeldung 2026
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="my-6 px-6">
         <slot />
       </div>
 
