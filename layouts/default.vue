@@ -161,6 +161,15 @@ useHead({
 
               <div class="navbar-dropdown">
                 <a
+                  href="/wettkampf/zeitplan"
+                  :class="{
+                    'is-selected': route.path == '/wettkampf/zeitplan',
+                  }"
+                  class="navbar-item"
+                >
+                  Zeitplan
+                </a>
+                <a
                   href="/wettkampf/regeln"
                   :class="{ 'is-selected': route.path == '/wettkampf/regeln' }"
                   class="navbar-item"
