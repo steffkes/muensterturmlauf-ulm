@@ -150,6 +150,25 @@ useHead({
               :class="{ 'is-selected': route.path == '/' }"
               >Startseite</a
             >
+
+            <div class="navbar-item has-dropdown is-hoverable">
+              <a
+                class="navbar-link"
+                :class="{ 'is-selected': route.path.startsWith('/wettkampf') }"
+              >
+                Wettkampf
+              </a>
+
+              <div class="navbar-dropdown">
+                <a
+                  href="/wettkampf/regeln"
+                  :class="{ 'is-selected': route.path == '/wettkampf/regeln' }"
+                  class="navbar-item"
+                >
+                  Regeln
+                </a>
+              </div>
+            </div>
           </div>
 
           <div class="navbar-end">
