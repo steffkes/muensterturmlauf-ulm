@@ -184,7 +184,7 @@ useHead({
             <div class="navbar-item">
               <div class="buttons">
                 <a
-                  href="//ulmer-muensterturmlauf.de/#disziplinen"
+                  href="//ulmer-muensterturmlauf.de/anmeldung/?event=368654&n=Einzel-Anmeldung&lang=de"
                   class="button is-success"
                 >
                   Anmeldung 2026
