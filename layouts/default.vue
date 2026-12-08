@@ -199,12 +199,6 @@ useHead({
         <slot />
       </div>
 
-      <div class="px-6">
-        <p class="has-text-right">
-          <a href="/impressum" class="has-text-grey-light">Impressum</a>
-        </p>
-      </div>
-
       <CompetitionsFooter mail="stefan@gelungen.es" class="px-6" />
     </div>
   </div>
