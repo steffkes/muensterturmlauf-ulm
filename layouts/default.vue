@@ -199,7 +199,7 @@ useHead({
         <slot />
       </div>
 
-      <CompetitionsFooter mail="stefan@gelungen.es" class="px-6" />
+      <CompetitionsFooter mail="stefan@gelungen.es" name="Münsterturmlauf Ulm" class="px-6" />
     </div>
   </div>
 </template>
