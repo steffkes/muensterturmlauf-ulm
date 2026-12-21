@@ -16,4 +16,7 @@ export default defineNuxtConfig({
     ? []
     : // Gerüst und Bausteine der Wettkampfseiten (main enthält nur den Footer)
       [["github:steffkes/competitions-layer#competitions-template", { install: true }]],
+  modules: ["@nuxtjs/plausible"],
+  // Domain setzt plugins/plausible-domain.client.js aus dem Hostnamen
+  plausible: {},
 });
