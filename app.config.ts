@@ -7,6 +7,7 @@ export default defineAppConfig({
       {
         label: "Wettkampf",
         children: [
+          { to: "/wettkampf/bestzeiten", label: "Bestzeiten" },
           { to: "/wettkampf/zeitplan", label: "Zeitplan" },
           { to: "/wettkampf/regeln", label: "Regeln" },
         ],
