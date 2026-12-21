@@ -1,6 +1,7 @@
 export const event = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
+  url: "https://muensterturmlauf-ulm.gelungen.es",
   name: "Münsterturmlauf Ulm",
   description: "Feuerwehr-Treppenlauf auf das Ulmer Münster",
   startDate: "2026-05-22",
@@ -10,7 +11,7 @@ export const event = {
   organizer: {
     "@type": "Person",
     name: "Stefan Matheis",
-    email: "mailto:stefan@mathe.is",
+    email: "mailto:stefan@gelungen.es",
     telephone: "+49 160 970 48 114",
   },
   location: {
@@ -37,12 +38,5 @@ export const event = {
   ],
 };
 
-export const formattedDate = new Date(event.startDate).toLocaleDateString(
-  "de-DE",
-  {
-    weekday: "long",
-    year: "2-digit",
-    month: "2-digit",
-    day: "2-digit",
-  },
-);
+// Zeile für den Teilen-Titel, gehört nicht zu schema.org
+export const subline = event.location.name;

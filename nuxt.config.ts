@@ -1,3 +1,10 @@
+import { existsSync } from "node:fs";
+
+// Liegt der Layer zum Entwickeln in layers/, lädt Nuxt ihn von dort –
+// dann nicht zusätzlich von GitHub, sonst ist alles doppelt registriert.
+// install: Nuxt installiert die Abhängigkeiten des Layers (z. B. uqr).
+const devLayer = existsSync(new URL("./layers/dev-competitions", import.meta.url));
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
@@ -5,6 +12,8 @@ export default defineNuxtConfig({
   features: {
     inlineStyles: false,
   },
-  // install: Nuxt installiert die Abhängigkeiten des Layers (z. B. uqr)
-  extends: [["github:steffkes/competitions-layer", { install: true }]],
+  extends: devLayer
+    ? []
+    : // Gerüst und Bausteine der Wettkampfseiten (main enthält nur den Footer)
+      [["github:steffkes/competitions-layer#competitions-template", { install: true }]],
 });

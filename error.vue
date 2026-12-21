@@ -10,20 +10,21 @@ const handleError = () => clearError({ redirect: "/" });
 
 <template>
   <NuxtLayout>
-    <div class="my-6">
-      <div class="content">
-        <h2>Das hat nicht geklappt ..</h2>
+    <section class="section">
+      <div class="container is-max-desktop">
+        <PageIntro title="Das hat nicht geklappt ..">
+          <p>Die aufgerufene Seite existiert nicht (mehr).</p>
+        </PageIntro>
 
-        <p>Die aufgeraufene Seite existiert nicht (mehr).</p>
-        <button @click="handleError" class="button">
+        <button @click="handleError" class="button is-primary">
           Bring mich zur Startseite
         </button>
 
-        <p class="mt-6 has-text-grey-lighter">
+        <p class="mt-6 has-text-grey">
           Fehler {{ error?.statusCode }}
           <span v-if="error?.statusMessage"> / {{ error.statusMessage }} </span>
         </p>
       </div>
-    </div>
+    </section>
   </NuxtLayout>
 </template>

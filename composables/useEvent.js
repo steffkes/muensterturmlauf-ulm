@@ -1,5 +1,3 @@
-import { event, formattedDate } from "../event";
+import { event, subline } from "../event";
 
-export const useEvent = async () => {
-  return { event, formattedDate };
-};
+export const useEvent = async () => ({ event, subline });
