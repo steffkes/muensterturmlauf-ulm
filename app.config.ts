@@ -3,7 +3,11 @@
 export default defineAppConfig({
   competition: {
     // Das Logo bringt mit der weißen Scheibe seinen eigenen Grund mit
-    hero: { verlauf: { desktop: false } },
+    hero: {
+      verlauf: { desktop: false },
+      // helles Foto ohne Verlauf: Datum in dunkler Schrift
+      schrift: { desktop: "dunkel" },
+    },
 
     navigation: [
       { to: "/", label: "Startseite" },
