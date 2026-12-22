@@ -2,6 +2,9 @@
 // (github:steffkes/competitions-layer, Branch competitions-template, app.config.ts).
 export default defineAppConfig({
   competition: {
+    // Das Logo bringt mit der weißen Scheibe seinen eigenen Grund mit
+    hero: { verlauf: { desktop: false } },
+
     navigation: [
       { to: "/", label: "Startseite" },
       {
